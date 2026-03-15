@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exhibit 1</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='exhibitTheme.css') }}">
+</head>
+<body class="memory-page">
+
+    <div class="exhibit-room">
+
+        <h1 class="exhibit-title">{{ exhibit.top_title }}</h1>
+
+        <div class="exhibit-frame">
+            <img src="{{ url_for('static', filename='images/' + exhibit.image) }}">
+        </div>
+
+        <div class="plaque">
+            <h2><q>{{ exhibit.title }}</q></h2>
+            <p>{{ exhibit.year }}</p>
+            <p>{{ exhibit.description }}</p>
+
+
+
+        </div>
+
+
+    </div>
+
+
+</body>
+</html>

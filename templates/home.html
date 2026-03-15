@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Museum Of Dory</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <header class="museum-hero">
+        <div class="museum-title-box">
+            <p class="museum-top">Department of Canine History</p>
+            <h1>The National Museum of Dory</h1>
+            <div class="museum-divider">
+                <span>◆</span>
+            </div>
+            <p class="museum-bottom">Permanent Collection • Est. 2026</p>
+        </div>
+    </header>
+
+    <div class="divider"><span>★</span></div>
+
+    <div class="plaque">
+        Permanent Collection
+    </div>
+    <div class="gallery">
+        <div class="photo">
+            <div class="frame">
+
+                <a href="{{ url_for('memory_page', name='photo1') }}">
+                    <img src="{{ url_for('static', filename='images/Dory1.jpeg') }}" alt="Dory Exhibit 1">
+                </a>
+            </div>
+            <div class="photo-text">Exhibit 1</div>
+
+            <div class="vote-info">
+                COLLECTION RATING
+                <div class="vote-number">{{ votes["dory1"] }}</div>
+            </div>
+
+
+
+        </div>
+
+        <div class="photo">
+            <div class="frame">
+                <a href="{{ url_for('memory_page', name='photo2') }}">
+                    <img src="{{ url_for('static', filename='images/Dory2.jpg') }}" alt="Dory Exhibit 2">
+                </a>
+            </div>
+            <div class="photo-text">Exhibit 2</div>
+            <div class="vote-info">
+                COLLECTION RATING
+                <div class="vote-number">{{ votes["dory2"] }}</div>
+            </div>
+        </div>
+
+        <div class="photo">
+            <div class="frame">
+                <a href="{{ url_for('memory_page', name='photo3') }}">
+                    <img src="{{ url_for('static', filename='images/Dory3.jpeg') }}" alt="Dory Exhibit 3">
+                </a>
+            </div>
+            <div class="photo-text">Exhibit 3</div>
+            <div class="vote-info">
+                COLLECTION RATING
+                <div class="vote-number">{{ votes["dory3"] }}</div>
+            </div>
+        </div>
+
+        <div class="photo">
+            <div class="frame">
+                <a href="{{ url_for('memory_page', name='photo4') }}">
+                    <img src="{{ url_for('static', filename='images/Dory4.jpeg') }}" alt="Dory Exhibit 4">
+                </a>
+            </div>
+            <div class="photo-text">Exhibit 4</div>
+            <div class="vote-info">
+                COLLECTION RATING
+                <div class="vote-number">{{ votes["dory4"] }}</div>
+            </div>
+        </div>
+
+        <div class="photo">
+            <div class="frame">
+                <a href="{{ url_for('memory_page', name='photo5') }}">
+                    <img src="{{ url_for('static', filename='images/Dory5.jpeg') }}" alt="Dory Exhibit 5">
+                </a>
+            </div>
+            <div class="photo-text">Exhibit 5</div>
+            <div class="vote-info">
+                COLLECTION RATING
+                <div class="vote-number">{{ votes["dory5"] }}</div>
+            </div>
+        </div>
+
+        <div class="photo">
+            <div class="frame">
+                <a href="{{ url_for('memory_page', name='photo6') }}">
+                    <img src="{{ url_for('static', filename='images/Dory6.jpeg') }}" alt="Dory Exhibit 6">
+                </a>
+            </div>
+            <div class="photo-text">Exhibit 6</div>
+            <div class="vote-info">
+                COLLECTION RATING
+                <div class="vote-number">{{ votes["dory6"] }}</div>
+            </div>
+        </div>
+
+        <div class="photo">
+            <div class="frame">
+                <a href="{{ url_for('memory_page', name='photo7') }}">
+                    <img src="{{ url_for('static', filename='images/Dory7.jpeg') }}" alt="Dory Exhibit 7">
+                </a>
+            </div>
+            <div class="photo-text">Exhibit 7</div>
+            <div class="vote-info">
+                COLLECTION RATING
+                <div class="vote-number">{{ votes["dory7"] }}</div>
+            </div>
+        </div>
+
+        <div class="photo">
+            <div class="frame">
+                <a href="{{ url_for('memory_page', name='photo8') }}">
+                    <img src="{{ url_for('static', filename='images/Dory8.jpeg') }}" alt="Dory Exhibit 8">
+                </a>
+            </div>
+            <div class="photo-text">Exhibit 8</div>
+            <div class="vote-info">
+                COLLECTION RATING
+                <div class="vote-number">{{ votes["dory8"] }}</div>
+            </div>
+        </div>
+
+        <div class="photo">
+            <div class="frame">
+                <a href="{{ url_for('memory_page', name='photo9') }}">
+                    <img src="{{ url_for('static', filename='images/Dory9.jpeg') }}" alt="Dory Exhibit 9">
+                </a>
+            </div>
+            <div class="photo-text">Exhibit 9</div>
+            <div class="vote-info">
+                COLLECTION RATING
+                <div class="vote-number">{{ votes["dory9"] }}</div>
+            </div>
+
+        </div>
+    </div>
+    <div class="collection-button-container">
+        <a href="{{ url_for('page2') }}" class="collection-button">
+            CLICK HERE TO VOTE
+        </a>
+    </div>
+</body>
+</html>

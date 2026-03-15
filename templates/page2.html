@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vote</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='page2style.css') }}">
+</head>
+
+<body>
+    <header class="museum-hero">
+        <div class="museum-title-box">
+
+            <h1>Which Dory Is Your Favorite?</h1>
+            <div class="museum-divider">
+                <span>◆</span>
+            </div>
+            <p class="museum-bottom">Vote Down Below</p>
+        </div>
+    </header>
+
+    <div class="divider">
+        <span>★</span>
+    </div>
+
+    <div class="gallery">
+        <div class="photo">
+            <div class="frame">
+                <img src="{{ url_for('static', filename='images/Dory1.jpeg') }}" alt="Dory Exhibit 1">
+            </div>
+            <form action="{{ url_for('vote') }}" method="POST">
+                <input type="hidden" name="dory" value="dory1">
+                <button type="submit" class="collection-button">VOTE AS FAVORITE</button>
+            </form>
+        </div>
+
+        <div class="photo">
+            <div class="frame">
+                <img src="{{ url_for('static', filename='images/Dory2.jpg') }}" alt="Dory Exhibit 2">
+            </div>
+            <form action="{{ url_for('vote') }}" method="POST">
+                <input type="hidden" name="dory" value="dory2">
+                <button type="submit" class="collection-button">VOTE AS FAVORITE</button>
+            </form>
+        </div>
+
+        <div class="photo">
+            <div class="frame">
+                <img src="{{ url_for('static', filename='images/Dory3.jpeg') }}" alt="Dory Exhibit 3">
+            </div>
+            <form action="{{ url_for('vote') }}" method="POST">
+                <input type="hidden" name="dory" value="dory3">
+                <button type="submit" class="collection-button">VOTE AS FAVORITE</button>
+            </form>
+        </div>
+
+        <div class="photo">
+            <div class="frame">
+                <img src="{{ url_for('static', filename='images/Dory4.jpeg') }}" alt="Dory Exhibit 4">
+            </div>
+            <form action="{{ url_for('vote') }}" method="POST">
+                <input type="hidden" name="dory" value="dory4">
+                <button type="submit" class="collection-button">VOTE AS FAVORITE</button>
+            </form>
+        </div>
+
+        <div class="photo">
+            <div class="frame">
+                <img src="{{ url_for('static', filename='images/Dory5.jpeg') }}" alt="Dory Exhibit 5">
+            </div>
+            <form action="{{ url_for('vote') }}" method="POST">
+                <input type="hidden" name="dory" value="dory5">
+                <button type="submit" class="collection-button">VOTE AS FAVORITE</button>
+            </form>
+        </div>
+
+        <div class="photo">
+            <div class="frame">
+                <img src="{{ url_for('static', filename='images/Dory6.jpeg') }}" alt="Dory Exhibit 6">
+            </div>
+            <form action="{{ url_for('vote') }}" method="POST">
+                <input type="hidden" name="dory" value="dory6">
+                <button type="submit" class="collection-button">VOTE AS FAVORITE</button>
+            </form>
+        </div>
+
+        <div class="photo">
+            <div class="frame">
+                <img src="{{ url_for('static', filename='images/Dory7.jpeg') }}" alt="Dory Exhibit 7">
+            </div>
+            <form action="{{ url_for('vote') }}" method="POST">
+                <input type="hidden" name="dory" value="dory7">
+                <button type="submit" class="collection-button">VOTE AS FAVORITE</button>
+            </form>
+        </div>
+
+        <div class="photo">
+            <div class="frame">
+                <img src="{{ url_for('static', filename='images/Dory8.jpeg') }}" alt="Dory Exhibit 8">
+            </div>
+            <form action="{{ url_for('vote') }}" method="POST">
+                <input type="hidden" name="dory" value="dory8">
+                <button type="submit" class="collection-button">VOTE AS FAVORITE</button>
+            </form>
+        </div>
+
+        <div class="photo">
+            <div class="frame">
+                <img src="{{ url_for('static', filename='images/Dory9.jpeg') }}" alt="Dory Exhibit 9">
+            </div>
+            <form action="{{ url_for('vote') }}" method="POST">
+                <input type="hidden" name="dory" value="dory9">
+                <button type="submit" class="collection-button">VOTE AS FAVORITE</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
